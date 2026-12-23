@@ -1,5 +1,5 @@
 // Paste your Supabase values here (see README). Empty = demo mode, saved in this browser only.
-const SUPABASE_URL = "https://rwyxrhvdgseeqeqdwjog.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://rwyxrhvdgseeqeqdwjog.supabase.co";
 const SUPABASE_KEY = "sb_publishable_70j6cTZCiTG1N0FbfUG1mQ_d5x4K1R_"; // the public "anon / publishable" key, never the secret key
 
 // Approximate values per 100 g: [kcal, protein, carbs, fat]
